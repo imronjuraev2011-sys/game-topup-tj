@@ -1,0 +1,318 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game TopUp TJ</title>
+    <meta name="description" content="Game TopUp TJ — магазин пополнения Free Fire, PUBG Mobile, Mobile Legends и Call of Duty.">
+    <style>
+        body {
+            background: #101827;
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 30px;
+        }
+
+        h1 {
+            color: #00e5ff;
+            font-size: 40px;
+            text-shadow: 0 0 15px #00e5ff;
+            animation: titleGlow 2s ease-in-out infinite alternate;
+        }
+        @keyframes titleGlow {
+    from {
+        text-shadow: 0 0 5px #00e5ff;
+    }
+    to {
+        text-shadow: 0 0 25px #00e5ff;
+    }
+}
+h2 {
+    animation: welcomeAppear 1s ease;
+}
+
+@keyframes welcomeAppear {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+        .game {
+            background: #1e293b;
+            padding: 20px;
+            margin: 15px auto;
+            border-radius: 15px;
+            max-width: 340px;
+            transition: all 0.3s ease;
+            width: 100%;
+box-sizing: border-box;
+        }
+        .game {
+    animation: cardAppear 0.8s ease;
+    animation-delay: 0.2s;
+    animation-fill-mode: both;
+}
+
+@keyframes cardAppear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+        button {
+            background: #00e5ff;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+        #orderResult {
+    background: #151f30;
+    border: 2px solid #00e5ff;
+    border-radius: 15px;
+    padding: 20px;
+    margin-top: 20px;
+    color: white;
+    box-shadow: 0 0 15px rgba(0, 229, 255, 0.2);
+}
+
+#orderResult h3 {
+    color: #00e5ff;
+    margin-top: 0;
+}
+
+#orderResult p {
+    font-size: 16px;
+    margin: 10px 0;
+}
+button {
+    transition: all 0.3s ease;
+}
+button {
+    animation: buttonAppear 0.8s ease;
+}
+
+@keyframes buttonAppear {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(0, 229, 255, 0.5);
+    cursor: pointer;
+}
+button:active {
+    transform: scale(0.95);
+}
+.game:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 20px rgba(0, 229, 255, 0.3);
+}
+@media (max-width: 600px) {
+    h1 {
+        font-size: 32px;
+    }
+}
+</style>
+    </style>
+</head>
+<body>
+    <h1>GAME TOPUP TJ</h1>
+    <h2>Добро пожаловать!</h2>
+    <p>Твой игровой магазин</p>
+
+    <div class="game">
+        <h2>Free Fire</h2>
+        <button>Пополнить</button>
+    </div>
+
+    <div class="game">
+        <h2>PUBG Mobile</h2>
+        <button>Пополнить</button>
+    </div>
+
+    <div class="game">
+        <h2>Mobile Legends</h2>
+        <button>Пополнить</button>
+    </div>
+
+    <div class="game">
+        <h2>Call of Duty Mobile</h2>
+        <button>Пополнить</button>
+    </div>
+
+<script>
+    const buttons = document.querySelectorAll("button");
+
+    buttons.forEach(function(button) {
+        button.addEventListener("click", function() {
+            alert("Скоро здесь появится пополнение!");
+        });
+    });
+</script>
+<h2 id="catalog">Каталог игр</h2>
+
+<div class="game">
+    <h2>Free Fire</h2>
+    <p>Алмазы и ваучеры</p>
+
+    <h3>Алмазы</h3>
+<div class="game">
+    <p>💎 100 алмазов</p>
+    <button onclick="selectProduct('100 алмазов')">
+    Выбрать
+</button>
+</div>
+<div class="game">
+    <p>💎 310 алмазов</p>
+    <button onclick="selectProduct('310 алмазов')">
+    Выбрать
+</button>
+</div>
+<div class="game">
+    <p>💎 520 алмазов</p>
+    <button onclick="selectProduct('520 алмазов')">
+    Выбрать
+</button>
+</div>
+<div class="game">
+    <p>💎 1060 алмазов</p>
+    <button onclick="selectProduct('1060 алмазов')">
+    Выбрать
+</button>
+</div>
+<div class="game">
+    <p>💎 2180 алмазов</p>
+    <button onclick="selectProduct('2180 алмазов')">
+    Выбрать
+</button>
+</div>
+<div class="game">
+    <p>💎 5600 алмазов</p>
+    <button onclick="selectProduct('5600 алмазов')">
+    Выбрать
+</button>
+</div>
+
+<h3>Ваучеры</h3>
+<div class="game">
+    <p>🎟️ Недельный ваучер Lite</p>
+    <button onclick="selectProduct('Недельный ваучер Lite')">
+    Выбрать
+</button>
+</div>
+<div class="game">
+    <p>🎟️ Недельный ваучер</p>
+    <button onclick="selectProduct('Недельный ваучер')">
+    Выбрать
+</button>
+</div>
+<div class="game">
+    <p>🎟️ Месячный ваучер</p>
+    <button onclick="selectProduct('Месячный ваучер')">
+    Выбрать
+</button>
+</div>
+    <button onclick="alert('Вы выбрали Free Fire!')">Выбрать</button>
+</div>
+
+<div class="game">
+    <h2>PUBG Mobile</h2>
+    <p>UC и Royale Pass</p>
+    <button onclick="alert('Вы выбрали PUBG Mobile!')">Выбрать</button>
+</div>
+
+<div class="game">
+    <h2>Call of Duty Mobile</h2>
+    <p>CP и Battle Pass</p>
+    <button onclick="alert('Вы выбрали Call of Duty Mobile!')">Выбрать</button>
+</div>
+
+<div class="game">
+    <h2>Mobile Legends</h2>
+    <p>Алмазы и ваучеры</p>
+    <button onclick="alert('Вы выбрали Mobile Legends!')">Выбрать</button>
+</div>
+<h2>Оформление заказа</h2>
+<p id="selectedProduct">Выбранный товар: пока не выбран</p>
+<p>Заполни данные для оформления заказа</p>
+<div class="game">
+    <p>Шаг 1. Выбери свою игру</p>
+    <label>Выбери игру:</label>
+
+<select id="gameName">
+    <option value="Free Fire">Free Fire</option>
+    <option value="PUBG Mobile">PUBG Mobile</option>
+    <option value="Mobile Legends">Mobile Legends</option>
+    <option value="Call of Duty Mobile">Call of Duty Mobile</option>
+</select>
+    <p>Шаг 2. Введи свой игровой ID</p>
+    <label>Введи свой игровой ID:</label>
+    <input type="text" id="gameID" placeholder="Например, 123456789">
+
+    <br><br>
+
+    <button onclick="checkOrder()">
+    Подтвердить заказ
+</button>
+<p id="orderResult"></p>
+<button onclick="window.location.href='#catalog'">
+    Вернуться к каталогу
+</button>
+
+</div>
+<script>
+function selectProduct(product) {
+    alert("Вы выбрали: " + product);
+
+    document.getElementById("selectedProduct").textContent =
+        "Выбранный товар: " + product;
+}
+
+function checkOrder() {
+    const gameID = document.getElementById("gameID").value;
+    if (!/^\d+$/.test(gameID.trim())) {
+    alert("Игровой ID должен содержать только цифры!");
+    return;
+}
+    if (gameID.trim().length < 5 || gameID.trim().length > 20) {
+    alert("Игровой ID должен содержать от 5 до 20 цифр!");
+    return;
+}
+    const gameName = document.getElementById("gameName").value;
+    const selectedProduct = document.getElementById("selectedProduct").textContent;
+
+if (selectedProduct === "Выбранный товар: пока не выбран") {
+    alert("Пожалуйста, выбери товар!");
+    return;
+}
+    if (gameID.trim() === "") {
+        alert("Пожалуйста, введи свой игровой ID!");
+    } else {
+    document.getElementById("orderResult").innerHTML =
+    "<h3>Заказ успешно подготовлен!</h3>" +
+    "<p>Игра: " + gameName + "</p>" +
+    "<p>" + selectedProduct + "</p>" +
+    "<p>Игровой ID: " + gameID + "</p>" +
+    "<p>Статус: Ожидает оплаты</p>";
+}
+}
+</script>
+</body>
+</html>
