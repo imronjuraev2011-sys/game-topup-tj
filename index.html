@@ -309,10 +309,21 @@ if (selectedProduct === "Выбранный товар: пока не выбра
     document.getElementById("orderResult").innerHTML =
     "<h3>Заказ успешно подготовлен!</h3>" +
     "<p>Игра: " + gameName + "</p>" +
-    "<p>" + selectedProduct + "</p>" +
+    "<p>Выбранный товар: " + selectedProduct + "</p>" +
     "<p>Игровой ID: " + gameID + "</p>" +
-    "<p>Статус: Ожидает оплаты</p>";
+    "<button onclick=\"copyGameID('" + gameID + "')\">Скопировать игровой ID</button>" +
+    "<p>Статус: Ожидает оплаты</p>" +
+    "<p>Заказ подготовлен. Ожидай подтверждения оплаты.</p>";
 }
+}
+function copyGameID(id) {
+    navigator.clipboard.writeText(id)
+        .then(function() {
+            alert("Игровой ID скопирован!");
+        })
+        .catch(function() {
+            alert("Не удалось скопировать ID.");
+        });
 }
 </script>
 </body>
