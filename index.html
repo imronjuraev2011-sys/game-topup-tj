@@ -368,6 +368,22 @@
             }
 
             result.hidden = false;
+            const order = {
+    game: currentGame,
+    product: currentProduct,
+    price: currentPrice,
+    gameID: gameID,
+    status: "Ожидает оплаты",
+    date: new Date().toLocaleString()
+};
+
+let orders = JSON.parse(localStorage.getItem("orders")) || [];
+
+orders.push(order);
+
+orders = orders.slice(-10);
+
+localStorage.setItem("orders", JSON.stringify(orders));
 
             result.innerHTML =
                 "<h3>Заказ подготовлен!</h3>" +
