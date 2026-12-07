@@ -407,6 +407,38 @@ localStorage.setItem("orders", JSON.stringify(orders));
                     alert("Не удалось скопировать ID.");
                 });
         }
+        function showOrders() {
+    let orders = JSON.parse(localStorage.getItem("orders")) || [];
+
+    const section = document.createElement("div");
+    section.className = "game";
+    section.innerHTML = "<h2>Мои заказы</h2>";
+
+    if (orders.length === 0) {
+        section.innerHTML += "<p>Пока заказов нет.</p>";
+    } else {
+        orders.slice().reverse().forEach(function(order) {
+            const item = document.createElement("div");
+
+            const details = document.createElement("p");
+            details.textContent =
+                "Игра: " + order.game +
+                " | Товар: " + order.product +
+                " | Цена: " + order.price + " сомони";
+
+            const status = document.createElement("p");
+            status.textContent = "Статус: " + order.status;
+
+            item.appendChild(details);
+            item.appendChild(status);
+            section.appendChild(item);
+        });
+    }
+
+    document.body.appendChild(section);
+}
+
+showOrders();
     </script>
 
 </body>
